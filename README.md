@@ -56,7 +56,7 @@ Most of what I build starts as an idea, then slowly evolves into an actual produ
 
 ## ⚡ What I'm Building
 
-### 🫀 HAP-AI
+###  HAP-AI
 An AI-powered healthcare project focused on intelligent heart disease prediction and clinical assistance.
 
 Built with the vision of making healthcare technology more accessible and smarter.
